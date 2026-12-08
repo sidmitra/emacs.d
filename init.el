@@ -72,7 +72,8 @@
 ;; Load org before we run rest of the config through org-babel
 (use-package org
   :demand t
-  :ensure t
+  ;; Pin to a stable release; Org master (10.0-pre) is mid-refactor and breaks org-mode.
+  :ensure (:ref "release_9.8.13")
   :bind (
          ("C-c a" . org-agenda)
          ("C-c k" . org-capture)
