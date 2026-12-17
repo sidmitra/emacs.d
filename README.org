@@ -11,6 +11,7 @@ but due to bad defaults, Emacs’ package manager, refuses to
 upgrade this and other built-in packages to higher releases
 from GNU Elpa.
 #+BEGIN_SRC emacs-lisp
+  ;; -*- lexical-binding: t; -*-
   (setq package-install-upgrade-built-in t)
   (use-package transient)
 #+END_SRC
@@ -226,7 +227,7 @@ This package, auto-dark-mode, introduces a minor mode in Emacs that enables auto
     :custom
     (auto-dark-themes '((ef-maris-dark) (ef-arbutus)))
     (auto-dark-polling-interval-seconds 5)
-    (auto-dark-allow-osascript nil)
+    (auto-dark-allow-osascript t)
     (auto-dark-allow-powershell nil)
     ;; (auto-dark-detection-method nil) ;; dangerous to be set manually
     ;; :hook

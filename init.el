@@ -91,7 +91,8 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(custom-safe-themes
-   '("0c6365671428e10c65569a99a9eb1d50a88e8a46e838f7ea37abba76a564e55b"
+   '("14aabaeb58706ef948a1608ee9b86634ed292d32c132c4dfda6d1b7f54f90fe0"
+     "0c6365671428e10c65569a99a9eb1d50a88e8a46e838f7ea37abba76a564e55b"
      "2b0531a540f4b51e524f551ed7374099f9d743b4de458ade0c52ba18ee6bfe46"
      "ea4dd126d72d30805c083421a50544e235176d9698c8c541b824b60912275ba1"
      "48cfb7c9e5ad83901f9789790a7ae427ab4242005c2ee6d0b0f0b5ff5e3f724e"
