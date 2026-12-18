@@ -1328,8 +1328,8 @@ consult-buffer to switch between buffers and recently opened files.
      consult-theme :preview-key '(:debounce 0.2 any)
      consult-ripgrep consult-git-grep consult-grep
      consult-bookmark consult-recent-file consult-xref
-     consult--source-bookmark consult--source-file-register
-     consult--source-recent-file consult--source-project-recent-file
+     consult-source-bookmark consult-source-file-register
+     consult-source-recent-file consult-source-project-recent-file
      ;; :preview-key "M-."
      :preview-key '(:debounce 0.4 any))
 
@@ -2119,6 +2119,12 @@ https://github.com/leon-barrett/just-mode.el
 
 * Notes
 ** org
+*** Load required org modules
+#+BEGIN_SRC emacs-lisp
+  (require 'org-archive)
+  (require 'org-clock)
+#+END_SRC
+
 *** Main config
 Note that org mode actually is installed first via init.el, to ensure org-babel can
 process this literate config property with the right version loaded. Otherwise the
