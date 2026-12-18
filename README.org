@@ -113,7 +113,7 @@ Not working anymore???
 https://github.com/wyuenho/emacs-pet
 #+BEGIN_SRC emacs-lisp
   (use-package exec-path-from-shell
-    :if (memq (window-system) '(mac ns))
+    :if (memq (window-system) '(mac ns neo)) ; neo is for neomacs
     :config (exec-path-from-shell-initialize))
 #+END_SRC
 
